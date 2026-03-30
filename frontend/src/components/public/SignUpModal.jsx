@@ -42,7 +42,7 @@ const SignUpModal = ({ setSignUpShowModal, setIsLoggedIn }) => {
 
   
   return (
-    <div className="bg-white w-[420px] rounded-lg p-8 shadow-xl relative">
+    <div className="bg-white w-[420] rounded-lg p-8 shadow-xl relative">
      
       <button
         onClick={() => {

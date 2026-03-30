@@ -23,7 +23,7 @@ const Hero = ( { setSignUpShowModal }) => {
 
       
         <div
-          className="md:w-[35%] w-full min-h-[400px] bg-cover bg-center"
+          className="md:w-[35%] w-full min-h-[400] bg-cover bg-center"
           style={{
             backgroundImage:
               "url('https://images.unsplash.com/photo-1507842217343-583bb7270b66')",
